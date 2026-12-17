@@ -1,12 +1,7 @@
 ## Aaron Durant
 
-Currently working on:
+Developer and motocross racer in Metro Detroit.
 
-- **Client work** — Designing, building, and maintaining fast websites for independent businesses around Metro Detroit.
-- **Motocross** — Building native iOS and watchOS software for riders, making tools I've wanted at the track for years.
-
-*Updated December 12, 2026*
-
----
+I design, build, and maintain websites for independent businesses, and I'm building native iOS and watchOS software for riders — the tools I've wanted at the track for years.
 
 [aarondurant.com](https://aarondurant.com) · [LinkedIn](https://www.linkedin.com/in/aaron-durant)
